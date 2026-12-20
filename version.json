@@ -4,7 +4,6 @@
  "sha256": "a38a386dd432a53220fee4fde04c6387d8ae147f1e4e969e5405263d4bcc59e7",
  "zip": "https://raw.githubusercontent.com/dandev-0412/knigovod-updates/main/updates/code.enc",
  "wraps": {
-  "98430a": "iCf/Bzc+kleebD4Ol6RH0xQNeSzNyunJk89tHDqsqJjiYCkdtZrz7b8RteefIr+JmzuDjufxPerjlk+IsKpM8fRCUsIQy8OYAhInZ+T0S4s=",
   "0e1d16": "OO0Lie0/bbJbMSfjPswCQklaay0hAKcX/cgCyaeOLovBbE5RinfGIXeSCJ1jJTwceUzpB0KOAX6GXHnXmz7HJGiPGKrlgDGX9br86O7+eXU=",
   "057acf": "7YsfdOOPKjYmKAZn8/KVMTbZgy9idZXUOk/pK4eMEkMcGIQZLS53XmzE2yZ6ZjPvWizrp+fRnuCqWsiwEJNefONnqDJxSHemo0v054OCc6U=",
   "336602": "ZJ5OA7yQj3iUWFsp2fewrAYJnjYsgCwWTPsXU07/t3msngLcmXDwW64IBEIoRfuQai03Nitc0gu/8THRPX1HAXHFY67teDW9uT/BxR6mVII=",
@@ -208,6 +207,7 @@
  "revoked": [
   "2d08e5bdb6",
   "72f214b02c",
+  "98430a",
   "aeb5c073a9"
  ],
  "plans": {
