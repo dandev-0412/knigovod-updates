@@ -104,6 +104,7 @@
   "fcb49c": "00lGnW897IBc2oTXqezygcNzmlXHqoNZffK1FGSH/2taSrE4ECxWqUVCLKafXqO+7RAfEhP1wPPSriEO2azrimgOFFAs1Y1wm2b4AaA8odQ=",
   "409682": "CwDkFms1rDqNW566U7hResSlwrjsovTCm5vaoxLFKTcXJe8YSNdTpu7Bd0d0KYzv/XMJKO/h+gqAuTdbalILL9Yw/VxGmSRO2QIIPDFUkeo=",
   "f5e470": "AVLkt3Rm7pzh12sk5T+3RcAM/4XZn9p1S85n/oWLBUMGVJKPcAh+JLkncfUGTby1Y3la4yS26kZxhvWeV8tn/YUcVXciSca1yMfaJx1psWo=",
+  "c12e12": "NNXoqq3AWuDAagt9/gQmJTzuE9q0pUZSrfFDAW89yw14JU/br2saE6gWvwbBBsJD8x903ZcpTyNwqMa9jiKYeetVEoNRSwZWyzAEj4DOJnM=",
   "359769": "pzqF0Fztn6LBmmdIbl+Hlii2XQcWPtO8pm/ZiSxpFGSLaORFGB4qzhb6l5q7FxXO6Z/hlZogvQSc0PspHUw0c/44x2BUrlxUNcseMgyFFco=",
   "7cefff": "yIkOOsZ25S6HPsHL0L9HtBU54we+5pCU2Opmejtu32RdK+zBGwLJi77/IKoH4unUs5LXW58ORhWjyfdQwXuADJwK8ol1qHzSH2ol0hVmwWs=",
   "2eedd0": "qtPm17f8RcfRsrn2UHdEINR/Ax23JAuN1mUuWVtGLH/ixhHwwYmLRb+OermGqLLQsNV65obm9gT0LbGW1kn1RVW/DF6yA++fy8AJy0CP0p0=",
@@ -207,10 +208,10 @@
  "revoked": [
   "2d08e5bdb6",
   "72f214b02c",
-  "aeb5c073a9",
-  "c12e12"
+  "aeb5c073a9"
  ],
  "plans": {
+  "c12e12": "std",
   "359769": "std",
   "7cefff": "std",
   "2eedd0": "std",
