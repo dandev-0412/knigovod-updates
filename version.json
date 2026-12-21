@@ -203,7 +203,17 @@
   "7a5d95": "w6bes9FboaaTr8f6HQX1m+6DY+Ql8DW3Q81hleS3rzzillYw5rgbrZ+eOK5Qvu8HWnm/yEELdITYK3pxh2bfaizqcDjBI+lXYPi1hIoInk4=",
   "8843ae": "r3o51I0UmxrFS4RCE4UIqMMyHtX5E6emg/tl6XVnYdbM4KNCAjKc2TqEvRzTGdX1k7tH6tfQM6dw7S3eP27ccUm1m/Fu7XrR8LHivQfTlSo=",
   "b94027": "yvQHS2B0tLMuWJyP1n0sX2Kg1tGHSC4NA/BAeAzYPkCN/deerI3gf6MzZuYw2mmwwY7vtRK9TTODDumyWM0MMbh3xZzc71W/k4AHrtKai/E=",
-  "eb1553": "yyUbFJLeD1+GMA2OAjU2K/C4l/AuzicmXnmdJMUF35klZ1h4fGOC0NifVrPY3+L+oyWOlfZPdqwMBxHIMcGyjQ+XU9fDqBDn7g/OByVbSYA="
+  "eb1553": "yyUbFJLeD1+GMA2OAjU2K/C4l/AuzicmXnmdJMUF35klZ1h4fGOC0NifVrPY3+L+oyWOlfZPdqwMBxHIMcGyjQ+XU9fDqBDn7g/OByVbSYA=",
+  "ff2bbe": "HIwcOZVIGJpGB4kqIW8gvQb+prbdPlwiiVXlDOvDSWnuJk/EswvKLxoecW+qMVE24rrY4/aNxC7LhbH2sr3fBak1MKY4XWE27FGXa6Q0aBQ=",
+  "d0c88c": "h/nmhdbAGe+Mke8vVrv/u9754GHc/HLadFS+/MWETrS+c4oDjURLz0icQXZ4ozg7XAaB1Fh5mv+8ZWDO3NPcu7fhvZmyEGEOWZ5Rd/cbcLw=",
+  "a4f9f5": "2g5vxOB5583ODElDF8BmwwNLbgXOt1XCyK7vIuHohH/pzs094AdOfINXRrKfuTsu+1nGoccsg+JVLlULB8IWW7F3XleSzA8iSmtn73yhv/M=",
+  "21e718": "K96h/hf1yLAkDH9hXBMG/Iv/Zj89DRH/6Py0xIW1jLOONWBzq+wPN3H68pnZ+KdEIrzGh8pol+RU383oDaIFAmBg+G5Ib+U4eHdzBLqU9oQ=",
+  "e3aaaf": "8k9PjXpY4WHUOvPH6w6XhCQ1BQEqvpz1OWLLBIu7EpWNl7o0Vwu/+ks/PssnD9cJVxIyzfUN0CUq+StokBoqONqo67pMHrn/uSbh+ulRUJE=",
+  "3e728c": "GLasy6grPKWImVFVO0C8j0POHyhoXtvzyK8DXKEk4oOrcJerFRVby1rpa9qI4hlalZ8eTZvuPJejmA3lPh4Paf5aAVBhDbKquKDOhRHv07k=",
+  "147b55": "6d53mCzB4SbmXHhpOIyrNI8vzpJwOFPK5bj385/nXoqzTxXAHVSxEeG7L9jrGB+a7m9q752/8xLMSISqSAk8KGKC+rct4n8UtzhkZYW8WFA=",
+  "62e77c": "KyTkv+5fgDLkhjJ0xLTme7LSlJqTCgO6wTvdLpW1sQsA2Nmr5Hvc0CkteYJov3B5hjK5SU7vD2tHEfffLKnkBsb9ztF340qKNTh9R1kRUXA=",
+  "eb73cf": "UnQckaAHR+OBPpE65lzIO7U5phweuaHBJJp2W7vZ+YMic3RBV4o2Ckm9myn4vTp+QD1uyi4ALswPgJ2t6NimLdVxWUUObw1ESiNMiHunNU0=",
+  "c936c7": "/JGy9QZYEWS/xLNe8uB3cBB6vU0phq+fHYY8pjETqY0bIUnDDGA54Nm6BTVBKoLShcRWptB8rCXO/zVI5JlybtvgQbnLJP67dMCnXyQhT8o="
  },
  "revoked": [
   "2d08e5bdb6",
@@ -310,7 +320,17 @@
   "7a5d95": "std",
   "8843ae": "std",
   "b94027": "std",
-  "eb1553": "std"
+  "eb1553": "std",
+  "ff2bbe": "trial",
+  "d0c88c": "trial",
+  "a4f9f5": "trial",
+  "21e718": "trial",
+  "e3aaaf": "trial",
+  "3e728c": "trial",
+  "147b55": "trial",
+  "62e77c": "trial",
+  "eb73cf": "trial",
+  "c936c7": "trial"
  },
  "until": {},
  "activate": "https://d5d3i22hqc67809gktrj.pzzsjmlr.apigw.yandexcloud.net"
