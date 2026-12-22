@@ -1,7 +1,7 @@
 {
- "version": "1.9.19",
- "notes": "Обезличиватель в меню «Ещё», файлы к обращениям, цвета и новогоднее оформление, 5 пробных заполнений, шаг обучения про колонки",
- "sha256": "9cf08a8f618e3009ce018b7d1a4527179f9fc52c092b9249583356bf2969eaab",
+ "version": "1.9.20",
+ "notes": "Тарифы «Базовый» и «Про», светлый цвет года, ровная шапочка на маскоте",
+ "sha256": "3e2c479df6a6d8403d3e120aa3f6858eecea577094604bbd27b7a8d00a4139f3",
  "zip": "https://raw.githubusercontent.com/dandev-0412/knigovod-updates/main/updates/code.enc",
  "wraps": {
   "98430a": "f9rjI8exSjYVoHkOp1G4yYPJNQerNPOqsQUDUaVIHkJnOzbgNVSHY1ZhS9vu4nPJ2xRFu3NUgeas32/HnzAJhnoJt9/OAONtiGAnnlaU6/c=",
