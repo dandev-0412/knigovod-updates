@@ -1,7 +1,7 @@
 {
- "version": "1.9.22",
- "notes": "Красное окошко за 7 дней до конца подписки со счётчиком и кнопкой продления",
- "sha256": "bdf2a1bdeefe78dcec23f6771098f63046b98b0667f86821c3dcb66b2a8a6148",
+ "version": "1.9.23",
+ "notes": "Окно после обновления открывается как надо; экран окончания ключа: выгрузка книг, продление, грустный маскот",
+ "sha256": "74a26eda1ac41a28adff7a96fcd69641e1afc00527ce81072a42b475e3e89c9e",
  "zip": "https://raw.githubusercontent.com/dandev-0412/knigovod-updates/main/updates/code.enc",
  "wraps": {
   "98430a": "f9rjI8exSjYVoHkOp1G4yYPJNQerNPOqsQUDUaVIHkJnOzbgNVSHY1ZhS9vu4nPJ2xRFu3NUgeas32/HnzAJhnoJt9/OAONtiGAnnlaU6/c=",
