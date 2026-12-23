@@ -1,7 +1,7 @@
 {
- "version": "1.9.21",
- "notes": "Клиент выбирается сам по выписке, тумблеры в Запоминании и параметрах, корзина в «Что запомнено», кнопка «Продлить подписку», белые глазки у маскота, крестики над НДС-колонками",
- "sha256": "481568e33f3968c105625ca591bca88baa5e38a1be34e64497dbb1a61c058b2e",
+ "version": "1.9.22",
+ "notes": "Красное окошко за 7 дней до конца подписки со счётчиком и кнопкой продления",
+ "sha256": "bdf2a1bdeefe78dcec23f6771098f63046b98b0667f86821c3dcb66b2a8a6148",
  "zip": "https://raw.githubusercontent.com/dandev-0412/knigovod-updates/main/updates/code.enc",
  "wraps": {
   "98430a": "f9rjI8exSjYVoHkOp1G4yYPJNQerNPOqsQUDUaVIHkJnOzbgNVSHY1ZhS9vu4nPJ2xRFu3NUgeas32/HnzAJhnoJt9/OAONtiGAnnlaU6/c=",
