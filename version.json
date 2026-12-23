@@ -1,7 +1,7 @@
 {
- "version": "1.9.23",
- "notes": "Окно после обновления открывается как надо; экран окончания ключа: выгрузка книг, продление, грустный маскот",
- "sha256": "74a26eda1ac41a28adff7a96fcd69641e1afc00527ce81072a42b475e3e89c9e",
+ "version": "1.9.24",
+ "notes": "Сообщения об ошибках уходят через наш сервер; срок ключа считается со дня активации; исправлен текст о занятом ключе",
+ "sha256": "de677cd07fe49996cfb4e644d4c105d73d26f8cfe877501fb2bb74a5674b6c7c",
  "zip": "https://raw.githubusercontent.com/dandev-0412/knigovod-updates/main/updates/code.enc",
  "wraps": {
   "98430a": "f9rjI8exSjYVoHkOp1G4yYPJNQerNPOqsQUDUaVIHkJnOzbgNVSHY1ZhS9vu4nPJ2xRFu3NUgeas32/HnzAJhnoJt9/OAONtiGAnnlaU6/c=",
