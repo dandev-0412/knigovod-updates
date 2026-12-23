@@ -1,7 +1,7 @@
 {
- "version": "1.9.20",
- "notes": "Тарифы «Базовый» и «Про», светлый цвет года, ровная шапочка на маскоте",
- "sha256": "3e2c479df6a6d8403d3e120aa3f6858eecea577094604bbd27b7a8d00a4139f3",
+ "version": "1.9.21",
+ "notes": "Клиент выбирается сам по выписке, тумблеры в Запоминании и параметрах, корзина в «Что запомнено», кнопка «Продлить подписку», белые глазки у маскота, крестики над НДС-колонками",
+ "sha256": "481568e33f3968c105625ca591bca88baa5e38a1be34e64497dbb1a61c058b2e",
  "zip": "https://raw.githubusercontent.com/dandev-0412/knigovod-updates/main/updates/code.enc",
  "wraps": {
   "98430a": "f9rjI8exSjYVoHkOp1G4yYPJNQerNPOqsQUDUaVIHkJnOzbgNVSHY1ZhS9vu4nPJ2xRFu3NUgeas32/HnzAJhnoJt9/OAONtiGAnnlaU6/c=",
