@@ -1,7 +1,7 @@
 {
- "version": "1.9.26",
- "notes": "Новые вкладки beta: титульный лист, основные средства, убытки, торговый сбор; «Разбивка beta»; маскот-подсказчик",
- "sha256": "f43e42cd7347378df0e37c27ae174d915d1aae0f2599a2aca2e9df39563a8f2e",
+ "version": "1.9.27",
+ "notes": "Кнопки beta открываются только у бета-тестеров; «Разбивка beta» и периоды книги в дополнительных параметрах",
+ "sha256": "ae0b86a49dd2d223cdb21028a857617fb89f423426c6ea2727e2b98ac3b3f003",
  "zip": "https://raw.githubusercontent.com/dandev-0412/knigovod-updates/main/updates/code.enc",
  "wraps": {
   "98430a": "f9rjI8exSjYVoHkOp1G4yYPJNQerNPOqsQUDUaVIHkJnOzbgNVSHY1ZhS9vu4nPJ2xRFu3NUgeas32/HnzAJhnoJt9/OAONtiGAnnlaU6/c=",
