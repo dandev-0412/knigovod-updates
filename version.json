@@ -1,7 +1,7 @@
 {
- "version": "1.9.24",
- "notes": "Сообщения об ошибках уходят через наш сервер; срок ключа считается со дня активации; исправлен текст о занятом ключе",
- "sha256": "de677cd07fe49996cfb4e644d4c105d73d26f8cfe877501fb2bb74a5674b6c7c",
+ "version": "1.9.25",
+ "notes": "Колонки по режиму, книга для налоговой по бланкам ФНС, смена тарифа со следующего срока",
+ "sha256": "fc95aed263a3af8bc61560d08a6aee4b2cdd156e6edb59e4348a432c190951e1",
  "zip": "https://raw.githubusercontent.com/dandev-0412/knigovod-updates/main/updates/code.enc",
  "wraps": {
   "98430a": "f9rjI8exSjYVoHkOp1G4yYPJNQerNPOqsQUDUaVIHkJnOzbgNVSHY1ZhS9vu4nPJ2xRFu3NUgeas32/HnzAJhnoJt9/OAONtiGAnnlaU6/c=",
