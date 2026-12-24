@@ -1,7 +1,7 @@
 {
- "version": "1.9.30",
- "notes": "Вкладки разделов книги видны сразу, ещё до выбора клиента",
- "sha256": "03ca8ce89c7677e1e5c3917e3a785fa5a35ec4ff7f1cf3c6d7df9e55a1ccae55",
+ "version": "1.9.31",
+ "notes": "Обновления при запуске надёжнее; шапка маскота не обрезается; ярлык на Windows",
+ "sha256": "96f7d1eb734d10e31270e80f361b2a3044b4b01dea263ca37a0d900e1c90fb53",
  "zip": "https://raw.githubusercontent.com/dandev-0412/knigovod-updates/main/updates/code.enc",
  "wraps": {
   "98430a": "f9rjI8exSjYVoHkOp1G4yYPJNQerNPOqsQUDUaVIHkJnOzbgNVSHY1ZhS9vu4nPJ2xRFu3NUgeas32/HnzAJhnoJt9/OAONtiGAnnlaU6/c=",
