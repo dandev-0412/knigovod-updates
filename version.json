@@ -1,7 +1,7 @@
 {
- "version": "1.9.29",
- "notes": "Новый значок программы с маскотом; обслуживание и ремонт техники больше не считаются её покупкой",
- "sha256": "2008a5e470733c833c8fed4700bd79550aa11c0647381b143d72d43f988c2517",
+ "version": "1.9.30",
+ "notes": "Вкладки разделов книги видны сразу, ещё до выбора клиента",
+ "sha256": "03ca8ce89c7677e1e5c3917e3a785fa5a35ec4ff7f1cf3c6d7df9e55a1ccae55",
  "zip": "https://raw.githubusercontent.com/dandev-0412/knigovod-updates/main/updates/code.enc",
  "wraps": {
   "98430a": "f9rjI8exSjYVoHkOp1G4yYPJNQerNPOqsQUDUaVIHkJnOzbgNVSHY1ZhS9vu4nPJ2xRFu3NUgeas32/HnzAJhnoJt9/OAONtiGAnnlaU6/c=",
