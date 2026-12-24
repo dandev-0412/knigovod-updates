@@ -1,7 +1,7 @@
 {
- "version": "1.9.25",
- "notes": "Колонки по режиму, книга для налоговой по бланкам ФНС, смена тарифа со следующего срока",
- "sha256": "fc95aed263a3af8bc61560d08a6aee4b2cdd156e6edb59e4348a432c190951e1",
+ "version": "1.9.26",
+ "notes": "Новые вкладки beta: титульный лист, основные средства, убытки, торговый сбор; «Разбивка beta»; маскот-подсказчик",
+ "sha256": "f43e42cd7347378df0e37c27ae174d915d1aae0f2599a2aca2e9df39563a8f2e",
  "zip": "https://raw.githubusercontent.com/dandev-0412/knigovod-updates/main/updates/code.enc",
  "wraps": {
   "98430a": "f9rjI8exSjYVoHkOp1G4yYPJNQerNPOqsQUDUaVIHkJnOzbgNVSHY1ZhS9vu4nPJ2xRFu3NUgeas32/HnzAJhnoJt9/OAONtiGAnnlaU6/c=",
