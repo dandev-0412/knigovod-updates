@@ -1,7 +1,7 @@
 {
- "version": "1.9.27",
- "notes": "Кнопки beta открываются только у бета-тестеров; «Разбивка beta» и периоды книги в дополнительных параметрах",
- "sha256": "ae0b86a49dd2d223cdb21028a857617fb89f423426c6ea2727e2b98ac3b3f003",
+ "version": "1.9.28",
+ "notes": "Автообновление при запуске и новый экран загрузки с маскотом",
+ "sha256": "65199bef8bb16add6a70a00bb2e4bb5611146a0112744e89450bcd2f760847e3",
  "zip": "https://raw.githubusercontent.com/dandev-0412/knigovod-updates/main/updates/code.enc",
  "wraps": {
   "98430a": "f9rjI8exSjYVoHkOp1G4yYPJNQerNPOqsQUDUaVIHkJnOzbgNVSHY1ZhS9vu4nPJ2xRFu3NUgeas32/HnzAJhnoJt9/OAONtiGAnnlaU6/c=",
