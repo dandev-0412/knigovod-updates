@@ -1,7 +1,7 @@
 {
- "version": "1.9.28",
- "notes": "Автообновление при запуске и новый экран загрузки с маскотом",
- "sha256": "65199bef8bb16add6a70a00bb2e4bb5611146a0112744e89450bcd2f760847e3",
+ "version": "1.9.29",
+ "notes": "Новый значок программы с маскотом; обслуживание и ремонт техники больше не считаются её покупкой",
+ "sha256": "2008a5e470733c833c8fed4700bd79550aa11c0647381b143d72d43f988c2517",
  "zip": "https://raw.githubusercontent.com/dandev-0412/knigovod-updates/main/updates/code.enc",
  "wraps": {
   "98430a": "f9rjI8exSjYVoHkOp1G4yYPJNQerNPOqsQUDUaVIHkJnOzbgNVSHY1ZhS9vu4nPJ2xRFu3NUgeas32/HnzAJhnoJt9/OAONtiGAnnlaU6/c=",
