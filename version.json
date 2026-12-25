@@ -1,7 +1,7 @@
 {
- "version": "1.9.33",
- "notes": "Раздел II: без семян, СЗР, запчастей и услуг в крупных покупках",
- "sha256": "bf02389876e10c3ea0bfcf9288cc35c94d51c5b336380a3bd716a9d564eb886a",
+ "version": "1.9.34",
+ "notes": "Ответы разработчика в программе, оценка, НДС до копейки, исправления книги",
+ "sha256": "cc19572a397665de7882ffee0fe635259ef81b37fe718721ce17e68bb3c0f6cd",
  "zip": "https://raw.githubusercontent.com/dandev-0412/knigovod-updates/main/updates/code.enc",
  "wraps": {
   "98430a": "f9rjI8exSjYVoHkOp1G4yYPJNQerNPOqsQUDUaVIHkJnOzbgNVSHY1ZhS9vu4nPJ2xRFu3NUgeas32/HnzAJhnoJt9/OAONtiGAnnlaU6/c=",
