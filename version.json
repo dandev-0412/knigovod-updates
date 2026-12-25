@@ -1,7 +1,7 @@
 {
- "version": "1.9.34",
- "notes": "Ответы разработчика в программе, оценка, НДС до копейки, исправления книги",
- "sha256": "cc19572a397665de7882ffee0fe635259ef81b37fe718721ce17e68bb3c0f6cd",
+ "version": "1.9.35",
+ "notes": "Новые тарифы «Базовый» и «Про»; пробной версии доступна книга для налоговой",
+ "sha256": "68963b4120e9da6f7700895eed00c57ace419c9d65531085931ac5e351730a34",
  "zip": "https://raw.githubusercontent.com/dandev-0412/knigovod-updates/main/updates/code.enc",
  "wraps": {
   "98430a": "f9rjI8exSjYVoHkOp1G4yYPJNQerNPOqsQUDUaVIHkJnOzbgNVSHY1ZhS9vu4nPJ2xRFu3NUgeas32/HnzAJhnoJt9/OAONtiGAnnlaU6/c=",
