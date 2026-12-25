@@ -1,7 +1,7 @@
 {
- "version": "1.9.31",
- "notes": "Обновления при запуске надёжнее; шапка маскота не обрезается; ярлык на Windows",
- "sha256": "96f7d1eb734d10e31270e80f361b2a3044b4b01dea263ca37a0d900e1c90fb53",
+ "version": "1.9.32",
+ "notes": "Ускорение, Разбивка beta листом в книге, значок банка, шапка маскота",
+ "sha256": "b6ae105bb188f8e35a43502e3b59898ad6e02d23a47dad844639abd93989b4eb",
  "zip": "https://raw.githubusercontent.com/dandev-0412/knigovod-updates/main/updates/code.enc",
  "wraps": {
   "98430a": "f9rjI8exSjYVoHkOp1G4yYPJNQerNPOqsQUDUaVIHkJnOzbgNVSHY1ZhS9vu4nPJ2xRFu3NUgeas32/HnzAJhnoJt9/OAONtiGAnnlaU6/c=",
