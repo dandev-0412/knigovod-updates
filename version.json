@@ -1,7 +1,7 @@
 {
- "version": "1.9.35",
- "notes": "Новые тарифы «Базовый» и «Про»; пробной версии доступна книга для налоговой",
- "sha256": "68963b4120e9da6f7700895eed00c57ace419c9d65531085931ac5e351730a34",
+ "version": "1.9.36",
+ "notes": "Водяной знак на выгрузках пробной версии",
+ "sha256": "f05f7eb8a23a32f9f4d17619fd04d3a1a34c2b9b35f8a341bd2893e649ddc17e",
  "zip": "https://raw.githubusercontent.com/dandev-0412/knigovod-updates/main/updates/code.enc",
  "wraps": {
   "98430a": "f9rjI8exSjYVoHkOp1G4yYPJNQerNPOqsQUDUaVIHkJnOzbgNVSHY1ZhS9vu4nPJ2xRFu3NUgeas32/HnzAJhnoJt9/OAONtiGAnnlaU6/c=",
