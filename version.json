@@ -1,7 +1,7 @@
 {
- "version": "1.9.32",
- "notes": "Ускорение, Разбивка beta листом в книге, значок банка, шапка маскота",
- "sha256": "b6ae105bb188f8e35a43502e3b59898ad6e02d23a47dad844639abd93989b4eb",
+ "version": "1.9.33",
+ "notes": "Раздел II: без семян, СЗР, запчастей и услуг в крупных покупках",
+ "sha256": "bf02389876e10c3ea0bfcf9288cc35c94d51c5b336380a3bd716a9d564eb886a",
  "zip": "https://raw.githubusercontent.com/dandev-0412/knigovod-updates/main/updates/code.enc",
  "wraps": {
   "98430a": "f9rjI8exSjYVoHkOp1G4yYPJNQerNPOqsQUDUaVIHkJnOzbgNVSHY1ZhS9vu4nPJ2xRFu3NUgeas32/HnzAJhnoJt9/OAONtiGAnnlaU6/c=",
