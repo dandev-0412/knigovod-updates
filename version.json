@@ -1,7 +1,7 @@
 {
- "version": "1.9.41",
- "notes": "Мелкие правки оформления",
- "sha256": "394a47c352fac066bc5473845588466e73e7fa338c241174ef4a278c237b4313",
+ "version": "1.9.42",
+ "notes": "Сообщения разбивки для книг по кварталам",
+ "sha256": "89b29e18026c5b37f757dbc84b6c7400337cea7826285aa95ea0e50f54291e4e",
  "zip": "https://raw.githubusercontent.com/dandev-0412/knigovod-updates/main/updates/code.enc",
  "wraps": {
   "98430a": "f9rjI8exSjYVoHkOp1G4yYPJNQerNPOqsQUDUaVIHkJnOzbgNVSHY1ZhS9vu4nPJ2xRFu3NUgeas32/HnzAJhnoJt9/OAONtiGAnnlaU6/c=",
