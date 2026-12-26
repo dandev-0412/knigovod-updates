@@ -1,7 +1,7 @@
 {
- "version": "1.9.39",
- "notes": "Титульный лист для организаций; Контрагент под Регистрацией",
- "sha256": "3627f5007c93efd553af8f582012984ba974969847646809dd864f7cdeec375a",
+ "version": "1.9.40",
+ "notes": "Разделы II–IV и титульный лист для всех; меню слева; контрагент в содержании",
+ "sha256": "31c1185b5f915a59b518fa63ff8f10470de07b9015dbd787bae97a67c934aa5e",
  "zip": "https://raw.githubusercontent.com/dandev-0412/knigovod-updates/main/updates/code.enc",
  "wraps": {
   "98430a": "f9rjI8exSjYVoHkOp1G4yYPJNQerNPOqsQUDUaVIHkJnOzbgNVSHY1ZhS9vu4nPJ2xRFu3NUgeas32/HnzAJhnoJt9/OAONtiGAnnlaU6/c=",
