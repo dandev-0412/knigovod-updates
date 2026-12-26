@@ -1,7 +1,7 @@
 {
- "version": "1.9.37",
- "notes": "Столбец «Контрагент» в книге для налоговой, исправления в заполнении и «Запоминании»",
- "sha256": "898277f17162f308246acba0692457933e58d237b7584479ceb43289cc9807e5",
+ "version": "1.9.38",
+ "notes": "Обезличивание бланка налоговой и PDF; ответы поддержки сразу",
+ "sha256": "5a831a1bddec9188f9c6199528f972bf7cafb745132d1f19f70bf4ef85c1256a",
  "zip": "https://raw.githubusercontent.com/dandev-0412/knigovod-updates/main/updates/code.enc",
  "wraps": {
   "98430a": "f9rjI8exSjYVoHkOp1G4yYPJNQerNPOqsQUDUaVIHkJnOzbgNVSHY1ZhS9vu4nPJ2xRFu3NUgeas32/HnzAJhnoJt9/OAONtiGAnnlaU6/c=",
