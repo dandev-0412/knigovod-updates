@@ -5,7 +5,6 @@
  "zip": "https://raw.githubusercontent.com/dandev-0412/knigovod-updates/main/updates/code.enc",
  "wraps": {
   "98430a": "f9rjI8exSjYVoHkOp1G4yYPJNQerNPOqsQUDUaVIHkJnOzbgNVSHY1ZhS9vu4nPJ2xRFu3NUgeas32/HnzAJhnoJt9/OAONtiGAnnlaU6/c=",
-  "0e1d16": "zLZ/nK3Yv/hegdCb+9GISrXSTH0BrcGLtIt9Ud2mO7N9PnqkdsM5fSSSqBdCUsgn/TH0s0jtpVc4pyQ1oysEuyZg3m9qN7Hc+kQ399ZhUjM=",
   "057acf": "EVnG4dujb6u6Etqw13Vv3OxlgBK7kaC6kIklxLCfTFkOiiq3L8WE78MRJBDk14oI8E9kG+Nce8p0jL7gSqWhtpfSIIx7XgU6h2zBBGQ8oSM=",
   "336602": "2JuB4VYyhhvNb+SVYOmh1OJalZuz/cqHV5VPIHy+BgTT6jqgec/1l8PgFkVzRdRNyfWEj3w00xglRfczzTUb8mkulqYs8KxAx0sLGo9hbTs=",
   "2ba1f1": "iNRKKwiwo4sut/8nd9UYLpZyCNMwcPXxG+JAKafLxgN7miwk5g/Gjorz1bD0nu4Ha1W9uUVh0NPzIrzvGpyE/kMH+qVmwb5FaKPI2TnwsqA=",
@@ -216,12 +215,12 @@
   "c936c7": "/JGy9QZYEWS/xLNe8uB3cBB6vU0phq+fHYY8pjETqY0bIUnDDGA54Nm6BTVBKoLShcRWptB8rCXO/zVI5JlybtvgQbnLJP67dMCnXyQhT8o="
  },
  "revoked": [
+  "0e1d16",
   "2d08e5bdb6",
   "72f214b02c",
   "aeb5c073a9"
  ],
  "plans": {
-  "0e1d16": "std",
   "c12e12": "std",
   "359769": "std",
   "7cefff": "std",
@@ -335,11 +334,8 @@
  "until": {},
  "activate": "https://d5d3i22hqc67809gktrj.pzzsjmlr.apigw.yandexcloud.net",
  "beta": [
-  "0e1d16",
   "98430a",
   "ff2bbe"
  ],
- "terms": {
-  "0e1d16": 12
- }
+ "terms": {}
 }
