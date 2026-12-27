@@ -1,7 +1,7 @@
 {
- "version": "1.9.43",
- "notes": "Обезличивание вложений: «…» вместо имён и номеров",
- "sha256": "5ec569fc7e50ad382566a66525135deed5dec3c4d992d676a8cde03a186b9650",
+ "version": "1.9.44",
+ "notes": "Обучение по периоду; платежи с пени не вносятся; «за третье лицо» красным; срок уплаты ЕНС не пишется",
+ "sha256": "3697e0a485bdf502aba9931e3ecad2760dcba488c2ea29a0ba83c1af1c08f152",
  "zip": "https://raw.githubusercontent.com/dandev-0412/knigovod-updates/main/updates/code.enc",
  "wraps": {
   "98430a": "f9rjI8exSjYVoHkOp1G4yYPJNQerNPOqsQUDUaVIHkJnOzbgNVSHY1ZhS9vu4nPJ2xRFu3NUgeas32/HnzAJhnoJt9/OAONtiGAnnlaU6/c=",
