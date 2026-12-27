@@ -1,7 +1,7 @@
 {
- "version": "1.9.44",
- "notes": "Обучение по периоду; платежи с пени не вносятся; «за третье лицо» красным; срок уплаты ЕНС не пишется",
- "sha256": "3697e0a485bdf502aba9931e3ecad2760dcba488c2ea29a0ba83c1af1c08f152",
+ "version": "1.9.45",
+ "notes": "Обучение по периоду; перетаскивание выписки; возвраты красным; платежи за другую организацию не вносятся",
+ "sha256": "f578d171b23142d9ebd509eb9900581970a0764451eb15456942e4c553d40cfb",
  "zip": "https://raw.githubusercontent.com/dandev-0412/knigovod-updates/main/updates/code.enc",
  "wraps": {
   "98430a": "f9rjI8exSjYVoHkOp1G4yYPJNQerNPOqsQUDUaVIHkJnOzbgNVSHY1ZhS9vu4nPJ2xRFu3NUgeas32/HnzAJhnoJt9/OAONtiGAnnlaU6/c=",
