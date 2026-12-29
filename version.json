@@ -1,7 +1,7 @@
 {
- "version": "1.9.46",
- "notes": "Шестерёнка карточками, счётчик страниц большой выписки, новое окно выбора статьи и разбивка, правки после проверки",
- "sha256": "890a06792c23b5e5d1d0989861e0a024dead45baa70647e1ac685d49d59f94e7",
+ "version": "1.9.47",
+ "notes": "Короткие формулировки для частых покупок, «+» в разбивке бухгалтера (beta), исправление ошибок",
+ "sha256": "5bc61b81fa85cc78351b63f7a8f4770b4bf41c99cac25a944a0420f02403dcf1",
  "zip": "https://raw.githubusercontent.com/dandev-0412/knigovod-updates/main/updates/code.enc",
  "wraps": {
   "98430a": "f9rjI8exSjYVoHkOp1G4yYPJNQerNPOqsQUDUaVIHkJnOzbgNVSHY1ZhS9vu4nPJ2xRFu3NUgeas32/HnzAJhnoJt9/OAONtiGAnnlaU6/c=",
@@ -337,5 +337,6 @@
   "98430a",
   "ff2bbe"
  ],
- "terms": {}
+ "terms": {},
+ "sig": "075637203ceb71f724ef2d4366da5cd8c3bfdc2bec5c09908dcfcf7d4be95d6f12fdd3b1f4cb361dc203446e0d8dbf207053eace5fb5230d29c0fce9d5dd88c0af47b96b817c8600e91fbebc0d2969f1f820ff208ec0969547adef911acccd5e9c7b5546a006e99485a9a80f839b2f70272aba094b306cf6f074361fe4ae89a2d8821804fed8ca457f29b13599f21327e83a72c82df3e0018db1f5341f63cae1600df1b1e7c160677f2eeeaaee3513dfdb1a92bec7b70198c63de21a7483a679b00343c014ccf947512acedc12ad764960df54cec7124ba0981b71df3bbec6b754a0763d5701dc14ab56b07a35ba7e4cd5f53de3d58199ba0d6c687ecdfbe8e6fabbb5b209d278a00753b45903880031dbdc05d855c4d3f8e74c067086a58482b209064532545dab647ed311e481032fef9eb0da6f495d9b2d1669dc82e0386a096296a4fad999821cc3fa70a1d24d4d4ee82aa3308b8b5f3272a15a311a078e341e056a5a820b95d1aadead97260514b7ca71f8afe7f68e7a701488b71a182a"
 }
