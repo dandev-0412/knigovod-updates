@@ -1,7 +1,7 @@
 {
- "version": "1.9.45",
- "notes": "Обучение по периоду; перетаскивание выписки; возвраты красным; платежи за другую организацию не вносятся",
- "sha256": "f578d171b23142d9ebd509eb9900581970a0764451eb15456942e4c553d40cfb",
+ "version": "1.9.46",
+ "notes": "Шестерёнка карточками, счётчик страниц большой выписки, новое окно выбора статьи и разбивка, правки после проверки",
+ "sha256": "890a06792c23b5e5d1d0989861e0a024dead45baa70647e1ac685d49d59f94e7",
  "zip": "https://raw.githubusercontent.com/dandev-0412/knigovod-updates/main/updates/code.enc",
  "wraps": {
   "98430a": "f9rjI8exSjYVoHkOp1G4yYPJNQerNPOqsQUDUaVIHkJnOzbgNVSHY1ZhS9vu4nPJ2xRFu3NUgeas32/HnzAJhnoJt9/OAONtiGAnnlaU6/c=",
